@@ -14,30 +14,30 @@
     "ajv": "^8.20.0",
     "compare-versions": "^6.1.1",
     "github-slugger": "^2.0.0",
-    "js-yaml": "^5.3.0",
+    "js-yaml": "^5.6.1",
     "mdast-util-gfm": "^3.1.0",
-    "mdast-util-to-markdown": "^2.1.2",
+    "mdast-util-to-markdown": "^2.2.6",
     "mdast-util-to-string": "^4.0.0",
     "mime-types": "^3.0.2",
     "remark": "^15.0.1",
     "remark-gfm": "^4.0.1",
-    "unist-util-visit": "^5.1.0"
+    "unist-util-visit": "^5.2.0"
   },
   "devDependencies": {
-    "@octokit/types": "^17.0.0",
+    "@octokit/types": "^19.0.0",
     "@types/js-yaml": "^4.0.9",
     "@types/mdast": "^4.0.4",
     "@types/mime-types": "^3.0.1",
-    "@types/node": "^24.13.3",
-    "@vitest/coverage-v8": "^4.1.11",
+    "@types/node": "^26.6.12",
+    "@vitest/coverage-v8": "^5.1.2",
     "esbuild": "^0.28.2",
     "escape-string-regexp": "^5.0.0",
     "file-url": "^4.0.0",
-    "octokit": "^5.0.5",
-    "prettier": "^3.9.6",
+    "octokit": "^5.0.7",
+    "prettier": "^3.10.3",
     "prettier-plugin-organize-imports": "^4.3.0",
-    "puppeteer": "^25.8.0",
-    "typescript": "^7.0.0",
-    "vitest": "^4.1.11"
+    "puppeteer": "^26.3.0",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
   }
 }
